@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="CarePlus Clinic - Premium Healthcare Services. Cardiology, Neurology, Orthopedics, and more. Our expert doctors provide world-class care.">
+    <meta name="keywords"
+        content="Clinic, Healthcare, Healthcare Services, Cardiology, Neurology, Orthopedics, Doctors, Book Appointment">
+    <title>CarePlus Clinic | Professional Healthcare & Specialized Treatment</title>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header role="banner">
+        <div class="logo">CarePlus</div>
+        <button class="hamburger" id="hamburger" aria-label="Open Navigation Menu"
+            aria-expanded="false">&#9776;</button>
+    </header>
+
+    <div class="layout">
+
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar" id="sidebar" role="navigation">
+            <ul id="main-nav">
+                <li class="active" data-target="heroSlider" role="link">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="3" y="3" width="7" height="7"></rect>
+                        <rect x="14" y="3" width="7" height="7"></rect>
+                        <rect x="14" y="14" width="7" height="7"></rect>
+                        <rect x="3" y="14" width="7" height="7"></rect>
+                    </svg>
+                    Dashboard
+                </li>
+                <li data-target="aboutSection" role="link">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="8" y1="6" x2="21" y2="6"></line>
+                        <line x1="8" y1="12" x2="21" y2="12"></line>
+                        <line x1="8" y1="18" x2="21" y2="18"></line>
+                        <polyline points="3 6 4 7 6 4"></polyline>
+                        <polyline points="3 12 4 13 6 10"></polyline>
+                        <polyline points="3 18 4 19 6 16"></polyline>
+                    </svg>
+                    My Onboarding Tasks
+                </li>
+                <li data-target="serviceSlider" role="link">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="16.5" y1="9.4" x2="7.5" y2="4.21"></line>
+                        <path
+                            d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z">
+                        </path>
+                        <polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline>
+                        <line x1="12" y1="22.08" x2="12" y2="12"></line>
+                    </svg>
+                    Products / Services
+                </li>
+                <li data-target="doctorSection" role="link">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+                        <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+                    </svg>
+                    Knowledge-Base
+                </li>
+                <li data-target="contactSection" role="link">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                        <line x1="16" y1="2" x2="16" y2="6"></line>
+                        <line x1="8" y1="2" x2="8" y2="6"></line>
+                        <line x1="3" y1="10" x2="21" y2="10"></line>
+                    </svg>
+                    Events
+                </li>
+                <li data-target="emailSection" role="link">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                        <polyline points="22,6 12,13 2,6"></polyline>
+                    </svg>
+                    Email
+                </li>
+                <li data-target="groupSection" role="link">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path
+                            d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z">
+                        </path>
+                    </svg>
+                    Groups
+                </li>
+            </ul>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main" id="gridContainer" role="main">
+
+            <!-- Hero Section -->
+            <section class="box container-1 slider-dots hero-bg reveal" id="heroSlider"
+                aria-label="Introduction Slider">
+                <div class="slider-wrapper">
+                    <div class="slides">
+                        <div class="slide">
+                            <h3>Quality Healthcare for You</h3>
+                            <p>Modern equipment and expert care for every patient.</p>
+                        </div>
+                        <div class="slide">
+                            <h3>Trusted Professionals</h3>
+                            <p>Over 20 years of excellence in the medical field.</p>
+                        </div>
+                    </div>
+                    <div class="dots" role="tablist">
+                        <span class="dot active" role="tab" aria-selected="true" aria-label="Slide 1"></span>
+                        <span class="dot" role="tab" aria-selected="false" aria-label="Slide 2"></span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- About Section -->
+            <section class="box container-2 reveal" id="aboutSection">
+                <div class="box-inner">
+                    <div class="box-icon" aria-hidden="true">🏥</div>
+                    <h2>About Our Clinic</h2>
+                    <p>CarePlus Clinic provides world-class healthcare services. We are dedicated to your long-term
+                        health and wellness.</p>
+                </div>
+            </section>
+
+            <!-- Services Section -->
+            <section class="box container-3 slider-arrows reveal" id="serviceSlider" aria-label="Specialized Services">
+                <button class="arrow left" aria-label="Previous Service">&lsaquo;</button>
+                <div class="slider-wrapper">
+                    <div class="slides">
+                        <div class="slide">
+                            <div class="service-name">Cardiology</div>
+                        </div>
+                        <div class="slide">
+                            <div class="service-name">Neurology</div>
+                        </div>
+                        <div class="slide">
+                            <div class="service-name">Orthopedics</div>
+                        </div>
+                    </div>
+                </div>
+                <button class="arrow right" aria-label="Next Service">&rsaquo;</button>
+            </section>
+
+            <!-- Choice Section -->
+            <section class="box container-4 reveal" id="doctorSection">
+                <h2>Why Choose Us?</h2>
+                <ul class="features">
+                    <li>✔ Experienced Doctors</li>
+                    <li>✔ Modern Equipment</li>
+                    <li>✔ Affordable Services</li>
+                </ul>
+            </section>
+
+            <!-- CTA Section -->
+            <section class="box container-5 reveal">
+                <div class="split-header" role="tablist">
+                    <div class="tab-a active" role="tab" aria-selected="true">Appointment</div>
+                    <div class="tab-b" role="tab" aria-selected="false">Emergency</div>
+                </div>
+                <div class="tab-content">
+                    <p>Book your consultation with our specialists.</p>
+                    <button class="primary">Book Appointment</button>
+                </div>
+            </section>
+
+            <!-- Testimonials Section -->
+            <section class="box container-6 slider-arrows reveal" id="testimonialSlider"
+                aria-label="Patient Testimonials">
+                <button class="arrow left" aria-label="Previous Testimonial">&lsaquo;</button>
+                <div class="slider-wrapper">
+                    <div class="slides">
+                        <div class="slide">"Excellent treatment and caring staff!"</div>
+                        <div class="slide">"Highly professional and modern facility."</div>
+                        <div class="slide">"The best healthcare experience in the city."</div>
+                    </div>
+                </div>
+                <button class="arrow right" aria-label="Next Testimonial">&rsaquo;</button>
+            </section>
+
+            <!-- Contact Section -->
+            <section class="box container-7 reveal" id="contactSection">
+                <h2>Contact Us</h2>
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <div class="info-item">
+                            <span class="info-icon">📍</span>
+                            <div>
+                                <h4>Our Location</h4>
+                                <p>123 Healthcare Way, Clinic City</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-icon">📞</span>
+                            <div>
+                                <h4>Phone Number</h4>
+                                <p>+1 (555) 123-4567</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-icon">📧</span>
+                            <div>
+                                <h4>Email Address</h4>
+                                <p>care@clinicplus.com</p>
+                            </div>
+                        </div>
+                    </div>
+                    <form class="contact-form" action="#" method="POST">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" placeholder="Your Name" aria-label="Your Name"
+                                required />
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" placeholder="Your Email" aria-label="Your Email"
+                                required />
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" placeholder="Your Message" aria-label="Your Message"
+                                rows="4" required></textarea>
+                        </div>
+                        <button type="submit" class="primary">Send Message</button>
+                    </form>
+                </div>
+            </section>
+
+            <!-- News Section -->
+            <section class="box container-8 reveal">
+                <h2>Latest News</h2>
+                <div class="blog-grid">
+                    <article class="blog-card">
+                        <h3>Health Tips for Summer</h3>
+                        <p>Stay hydrated and protect your skin with these simple tips.</p>
+                    </article>
+                    <article class="blog-card">
+                        <h3>Advanced Equipment</h3>
+                        <p>We've added new MRI machines to our cardiology unit.</p>
+                    </article>
+                    <article class="blog-card">
+                        <h3>Community Health</h3>
+                        <p>Our monthly health fair is coming up this Saturday.</p>
+                    </article>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <footer role="contentinfo">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <div class="logo">CarePlus</div>
+                <p style="margin-top: 1rem; opacity: 0.7;">State-of-the-art medical care with a human touch. Over 20
+                    years of trusted service.</p>
+            </div>
+            <div class="footer-col">
+                <h3>Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#aboutSection">About Us</a></li>
+                    <li><a href="#serviceSlider">Services</a></li>
+                    <li><a href="#contactSection">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Contact Info</h3>
+                <ul class="footer-links">
+                    <li>📍 123 Clinic Ave, City</li>
+                    <li>📞 +1 (555) 123-4567</li>
+                    <li>📧 info@careplus.com</li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Follow Us</h3>
+                <div style="display: flex; gap: 15px; font-size: 1.2rem;">
+                    <a href="#" aria-label="Facebook">FB</a>
+                    <a href="#" aria-label="Twitter">TW</a>
+                    <a href="#" aria-label="Instagram">IG</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2026 CarePlus Clinic. All rights reserved.
+        </div>
+    </footer>
+
+    <a href="#" id="backToTop" aria-label="Scroll to top of page">↑</a>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
